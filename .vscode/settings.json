@@ -1,0 +1,7 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic"
+  ,
+  "yaml.schemas": {
+    "./schemas/bukkit-plugin.schema.json": ["src/main/resources/plugin.yml"]
+  }
+}

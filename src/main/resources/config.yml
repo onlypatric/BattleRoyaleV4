@@ -1,0 +1,7 @@
+autosave:
+  enabled: true
+  interval_minutes: 5
+backups:
+  enabled: true
+  retention: 5
+

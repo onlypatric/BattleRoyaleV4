@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bukkit/Paper plugin.yml",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "name": { "type": "string" },
+    "main": { "type": "string" },
+    "version": { "type": "string" },
+    "api-version": { "type": "string" },
+    "authors": { "type": "array", "items": { "type": "string" } },
+    "website": { "type": "string" },
+    "commands": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "description": { "type": "string" },
+          "usage": { "type": "string" },
+          "aliases": {
+            "oneOf": [
+              { "type": "array", "items": { "type": "string" } },
+              { "type": "string" }
+            ]
+          },
+          "permission": { "type": "string" }
+        }
+      }
+    },
+    "permissions": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "default": { "type": "string" },
+          "children": { "type": "object" }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "required": ["name", "main", "version", "api-version"]
+}
+

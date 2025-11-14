@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../schemas/bukkit-plugin.schema.json
+name: BattleRoyale
+main: dev.patric.battleroyale.BattleRoyalePlugin
+version: 0.1.0-v1
+api-version: '1.21'
+authors: ["patric"]
+website: "https://localhost"
+softdepend: ["PlaceholderAPI"]
+permissions:
+  hg.player:
+    default: true
+  hg.admin:
+    default: op
